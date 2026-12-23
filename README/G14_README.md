@@ -1,10 +1,7 @@
 # G14 -- T14 Load/store unit and bus protocol checker
 
-Members:<B.Shreya Paul 250102025>
-        <B.Charan Saai 250102029>
-        <K.Koushik Naidu 250102045>
-        <K.Ashmitha Reddy 250102053>
-        <K.Anish Reddy 250102054>
+NAME:<B.Shreya Paul 250102025>
+
 ## 1. Files
 
 ```
